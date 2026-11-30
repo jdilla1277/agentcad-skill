@@ -1,9 +1,9 @@
 {
   "package_wheel": {
-    "filename": "agentcad-0.8.2-py3-none-any.whl",
-    "sha256": "ca028d2be890f29011edf545b3994eb791fdb58090d274a18d859f8e6fe26dae"
+    "filename": "agentcad-0.8.3-py3-none-any.whl",
+    "sha256": "896de6de91c80ebc9dbdcd14e83ac7927be87385bedc32e8674a5b2736323113"
   },
-  "source_revision": "baa4c5a754a2454135e1f8c443bc40c34278ce92",
-  "tag": "v0.8.2",
-  "version": "0.8.2"
+  "source_revision": "2741783c41c1c3077e366e691ef0be9fd1991c16",
+  "tag": "v0.8.3",
+  "version": "0.8.3"
 }
